@@ -1,0 +1,139 @@
+"grupo","variable","etiqueta","n","p_shapiro","p_lillie"
+"Cite0","Glucose","Glucosa",96,0.317759078725373,0.162379233741365
+"Cite1","Glucose","Glucosa",93,0.538537781352188,0.273330355009391
+"Cite2","Glucose","Glucosa",86,0.937219700393131,0.823148597186832
+"Cite3","Glucose","Glucosa",76,0.378753023575063,0.0541599265156037
+"Cite4","Glucose","Glucosa",60,0.455613120244577,0.179689038613551
+"Cite5","Glucose","Glucosa",45,0.460864662087516,0.654966059925781
+"Cite0","TG","Triglicéridos",96,0.630558465553186,0.205738029507835
+"Cite1","TG","Triglicéridos",93,0.0232964840708708,0.295346045661468
+"Cite2","TG","Triglicéridos",86,0.664354683902255,0.032721198337195
+"Cite3","TG","Triglicéridos",76,0.119005546230117,0.438947230237776
+"Cite4","TG","Triglicéridos",60,0.364245945669935,0.161612630734526
+"Cite5","TG","Triglicéridos",45,0.416042549281854,0.311742657296987
+"Cite0","Cholesterol","Colesterol total",96,0.56698724844828,0.30890073495418
+"Cite1","Cholesterol","Colesterol total",93,0.0952116181861056,0.7645847528017
+"Cite2","Cholesterol","Colesterol total",86,0.853981254896623,0.414335379236295
+"Cite3","Cholesterol","Colesterol total",76,0.00144158867597993,0.164541448634219
+"Cite4","Cholesterol","Colesterol total",60,0.369173139007302,0.799802312722901
+"Cite5","Cholesterol","Colesterol total",45,0.412265131750858,0.498119668703946
+"Cite0","HDL","Colesterol HDL",96,0.000283057242823691,0.00679005809106302
+"Cite1","HDL","Colesterol HDL",93,0.46604703133132,0.269517731607714
+"Cite2","HDL","Colesterol HDL",86,0.143901710752161,0.473485706265637
+"Cite3","HDL","Colesterol HDL",76,0.688049000293133,0.650508791417387
+"Cite4","HDL","Colesterol HDL",60,0.289910931949362,0.109137504921605
+"Cite5","HDL","Colesterol HDL",45,0.516986140905328,0.530772637357878
+"Cite0","LDL","Colesterol LDL",96,0.085219057692743,0.450798698307915
+"Cite1","LDL","Colesterol LDL",93,0.102484438634141,0.192321211253487
+"Cite2","LDL","Colesterol LDL",86,0.911222297370142,0.630051365631931
+"Cite3","LDL","Colesterol LDL",76,0.0280420535809829,0.0361437506925991
+"Cite4","LDL","Colesterol LDL",60,0.605305404082583,0.263676190392468
+"Cite5","LDL","Colesterol LDL",45,0.833347833325153,0.842817694245486
+"Cite0","HbA1c","Hemoglobina glicosilada (HbA1c)",96,0.254099885094816,0.0293938332063309
+"Cite1","HbA1c","Hemoglobina glicosilada (HbA1c)",93,0.301666094482581,0.244279686326719
+"Cite2","HbA1c","Hemoglobina glicosilada (HbA1c)",86,0.0697335920868277,0.146991207474432
+"Cite3","HbA1c","Hemoglobina glicosilada (HbA1c)",76,0.08190639371822,0.0127834087395989
+"Cite4","HbA1c","Hemoglobina glicosilada (HbA1c)",60,0.678251771917101,0.135662509351983
+"Cite5","HbA1c","Hemoglobina glicosilada (HbA1c)",45,0.552681353022186,0.145502597664326
+"Cite0","HOMA_IR","HOMA-IR",96,0.86788415767297,0.888437274636739
+"Cite1","HOMA_IR","HOMA-IR",93,0.82552123040656,0.946031526935273
+"Cite2","HOMA_IR","HOMA-IR",86,0.359897241354612,0.215724902854081
+"Cite3","HOMA_IR","HOMA-IR",76,0.0465925978982242,0.398052710560092
+"Cite4","HOMA_IR","HOMA-IR",60,0.177906812667569,0.332805320686428
+"Cite5","HOMA_IR","HOMA-IR",45,0.660281113076208,0.380948273852932
+"Cite0","AST","AST (TGO)",96,0.838945633611995,0.364364556386816
+"Cite1","AST","AST (TGO)",93,0.0620149738304506,0.0388394969920617
+"Cite2","AST","AST (TGO)",86,0.799369795311217,0.438861334332132
+"Cite3","AST","AST (TGO)",76,0.405973943843119,0.238635761312301
+"Cite4","AST","AST (TGO)",60,0.961018128506168,0.821860548098341
+"Cite5","AST","AST (TGO)",45,0.14942026405025,0.127905314325453
+"Cite0","ALT","ALT (TGP)",96,0.884505433633142,0.793906752020444
+"Cite1","ALT","ALT (TGP)",93,0.277667334598415,0.3908648824943
+"Cite2","ALT","ALT (TGP)",86,0.368389763859076,0.125508888881368
+"Cite3","ALT","ALT (TGP)",76,0.365687954523671,0.890243967237224
+"Cite4","ALT","ALT (TGP)",60,0.996002556333581,0.996360919052285
+"Cite5","ALT","ALT (TGP)",45,0.798219830624944,0.178897112289146
+"Cite0","CRP","Proteína C reactiva (PCR)",96,0.428426931341916,0.484669811698236
+"Cite1","CRP","Proteína C reactiva (PCR)",93,0.294863419983017,0.390122446238368
+"Cite2","CRP","Proteína C reactiva (PCR)",86,0.493178098784892,0.530933153147526
+"Cite3","CRP","Proteína C reactiva (PCR)",76,0.853657395958799,0.623127964483045
+"Cite4","CRP","Proteína C reactiva (PCR)",60,0.0899446893114455,0.338380130271443
+"Cite5","CRP","Proteína C reactiva (PCR)",45,0.731699199992533,0.824395065221861
+"Cite0","Weight","Peso (kg)",96,0.969099863944289,0.718658011318898
+"Cite1","Weight","Peso (kg)",93,0.0950729352621587,0.0270249871764048
+"Cite2","Weight","Peso (kg)",86,0.495441892570409,0.740877915597784
+"Cite3","Weight","Peso (kg)",76,0.776442424085447,0.872480381531563
+"Cite4","Weight","Peso (kg)",60,0.376689061338541,0.225052981116011
+"Cite5","Weight","Peso (kg)",45,0.175628650895715,0.220941008788365
+"Cite0","BMI","Índice de masa corporal (IMC)",96,0.168943899419714,0.632985605346933
+"Cite1","BMI","Índice de masa corporal (IMC)",93,0.013295064380432,0.0420937971783262
+"Cite2","BMI","Índice de masa corporal (IMC)",86,0.0253614447674695,0.031903325618014
+"Cite3","BMI","Índice de masa corporal (IMC)",76,0.318783387621653,0.376263696576697
+"Cite4","BMI","Índice de masa corporal (IMC)",60,0.807634915537199,0.238337534392034
+"Cite5","BMI","Índice de masa corporal (IMC)",45,0.152837792566832,0.347598095253365
+"Cite0","Waist","Circunferencia de cintura (cm)",96,0.441146397522569,0.307908798740014
+"Cite1","Waist","Circunferencia de cintura (cm)",93,0.741875482873991,0.497496559459104
+"Cite2","Waist","Circunferencia de cintura (cm)",86,0.678207898524491,0.405030976963937
+"Cite3","Waist","Circunferencia de cintura (cm)",76,0.701606322796968,0.698824045937885
+"Cite4","Waist","Circunferencia de cintura (cm)",60,0.214968257503884,0.38565686532934
+"Cite5","Waist","Circunferencia de cintura (cm)",45,0.170807020284927,0.111811029143798
+"Cite0","Hip","Circunferencia de cadera (cm)",96,0.648885921065778,0.550406006804133
+"Cite1","Hip","Circunferencia de cadera (cm)",93,0.135959452864101,0.0712248643071603
+"Cite2","Hip","Circunferencia de cadera (cm)",86,0.596109961361841,0.13281939404342
+"Cite3","Hip","Circunferencia de cadera (cm)",76,0.193533235060159,0.582085996814991
+"Cite4","Hip","Circunferencia de cadera (cm)",60,0.728115506379863,0.780148793460197
+"Cite5","Hip","Circunferencia de cadera (cm)",45,0.159094738273969,0.158482237709348
+"Cite0","WHR","Relación cintura-cadera (RCC)",96,0.209023122958009,0.494520242045501
+"Cite1","WHR","Relación cintura-cadera (RCC)",93,0.831056405107716,0.609361698923509
+"Cite2","WHR","Relación cintura-cadera (RCC)",86,0.370084988782174,0.230679105516593
+"Cite3","WHR","Relación cintura-cadera (RCC)",76,0.41079963022975,0.110202594892129
+"Cite4","WHR","Relación cintura-cadera (RCC)",60,0.618857875016722,0.646249788605442
+"Cite5","WHR","Relación cintura-cadera (RCC)",45,0.613407004376792,0.650754204855814
+"Cite0","BloodPressureSys","Presión arterial sistólica",96,0.112552541799341,0.503185735126967
+"Cite1","BloodPressureSys","Presión arterial sistólica",93,0.0903251421940668,0.455221265803733
+"Cite2","BloodPressureSys","Presión arterial sistólica",86,0.445794751838576,0.582121456661089
+"Cite3","BloodPressureSys","Presión arterial sistólica",76,0.887746253627941,0.493047321286214
+"Cite4","BloodPressureSys","Presión arterial sistólica",60,0.624775081925416,0.327861767995937
+"Cite5","BloodPressureSys","Presión arterial sistólica",45,0.383442004405661,0.726892008857231
+"Cite0","BloodPressureDia","Presión arterial diastólica",96,0.665161140730129,0.207546789045507
+"Cite1","BloodPressureDia","Presión arterial diastólica",93,0.910561039975298,0.532164865152702
+"Cite2","BloodPressureDia","Presión arterial diastólica",86,0.352466470469829,0.0620555106717444
+"Cite3","BloodPressureDia","Presión arterial diastólica",76,0.355616949051449,0.0129312675044826
+"Cite4","BloodPressureDia","Presión arterial diastólica",60,0.621847227795154,0.323305394306992
+"Cite5","BloodPressureDia","Presión arterial diastólica",45,0.948068996897461,0.74830716839476
+"Cite0","MaizeIntake","Consumo de maíz",96,2.66218960932355e-06,1.999096432911e-10
+"Cite1","MaizeIntake","Consumo de maíz",93,0.000155715863569894,4.58445634949647e-08
+"Cite2","MaizeIntake","Consumo de maíz",86,7.05734657858873e-06,1.66508012692284e-08
+"Cite3","MaizeIntake","Consumo de maíz",76,9.87925340957045e-05,5.7498804765257e-09
+"Cite4","MaizeIntake","Consumo de maíz",60,7.36234048884244e-05,8.90249508777248e-08
+"Cite5","MaizeIntake","Consumo de maíz",45,0.00983012422857341,0.0097693290936677
+"Cite0","SugaryBeverages","Bebidas azucaradas",96,1.47769088270308e-06,2.400377147969e-11
+"Cite1","SugaryBeverages","Bebidas azucaradas",93,1.76122605351997e-05,8.27254074362227e-08
+"Cite2","SugaryBeverages","Bebidas azucaradas",86,2.30833832381308e-05,1.21671317212849e-07
+"Cite3","SugaryBeverages","Bebidas azucaradas",76,8.69900373072963e-05,4.58257743218934e-07
+"Cite4","SugaryBeverages","Bebidas azucaradas",60,0.000174055405788325,6.48225982578212e-07
+"Cite5","SugaryBeverages","Bebidas azucaradas",45,0.00938315451819021,0.00466494221646755
+"Cite0","LegumeIntake","Consumo de leguminosas",96,0.112585457344818,0.0114851913459757
+"Cite1","LegumeIntake","Consumo de leguminosas",93,0.00519508253576763,0.000711648845472697
+"Cite2","LegumeIntake","Consumo de leguminosas",86,0.0406852587316295,0.00773031762693708
+"Cite3","LegumeIntake","Consumo de leguminosas",76,0.0712108611421776,0.000580286314302867
+"Cite4","LegumeIntake","Consumo de leguminosas",60,0.00431703998164191,0.0290878958130993
+"Cite5","LegumeIntake","Consumo de leguminosas",45,0.0161037117033935,0.0175972449579725
+"Cite0","FastFoodFrequency","Frecuencia de comida rápida",96,5.47522247439375e-06,4.68565107797308e-08
+"Cite1","FastFoodFrequency","Frecuencia de comida rápida",93,2.78326457001844e-05,3.19884986703702e-08
+"Cite2","FastFoodFrequency","Frecuencia de comida rápida",86,2.35624670676632e-05,4.1622493877732e-08
+"Cite3","FastFoodFrequency","Frecuencia de comida rápida",76,8.5756912678631e-05,4.60961409189134e-07
+"Cite4","FastFoodFrequency","Frecuencia de comida rápida",60,0.000105241478176678,2.15127853840045e-09
+"Cite5","FastFoodFrequency","Frecuencia de comida rápida",45,0.0311311654462803,0.00327363369576937
+"Cite0","FruitVegetableIntake","Consumo de frutas y verduras",96,4.05990457787942e-07,1.05046781076178e-13
+"Cite1","FruitVegetableIntake","Consumo de frutas y verduras",93,3.18060755132503e-07,3.28189999542195e-15
+"Cite2","FruitVegetableIntake","Consumo de frutas y verduras",86,1.44950104179769e-05,1.13707929200531e-09
+"Cite3","FruitVegetableIntake","Consumo de frutas y verduras",76,3.59340538272565e-05,1.89039244351881e-09
+"Cite4","FruitVegetableIntake","Consumo de frutas y verduras",60,7.89766620128669e-05,1.53762799870787e-06
+"Cite5","FruitVegetableIntake","Consumo de frutas y verduras",45,0.0046657040713387,0.000458891241492313
+"Cite0","AlcoholIntake","Consumo de alcohol",96,0.647624770501119,0.631257888575314
+"Cite1","AlcoholIntake","Consumo de alcohol",93,0.355742001103193,0.711667235495406
+"Cite2","AlcoholIntake","Consumo de alcohol",86,0.377289974932667,0.0914578835774908
+"Cite3","AlcoholIntake","Consumo de alcohol",76,0.0128319808389779,0.124483874673814
+"Cite4","AlcoholIntake","Consumo de alcohol",60,0.0162481941423084,0.0623214873330746
+"Cite5","AlcoholIntake","Consumo de alcohol",45,0.941214118538743,0.644781176084414
